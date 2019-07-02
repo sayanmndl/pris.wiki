@@ -20,6 +20,9 @@ The audio signal is a three-dimensional signal in which three axes represent tim
 
 - Result: spectrum of the log of the spectrum of the time signal -> was named cepstrum 
 
+MFCC: The coefficients that make up the Mel-frequency cepstrum: 
+
+![Cepstral coefficients](https://cdn-images-1.medium.com/max/1600/1*dWnjn5LLS0j8St53ACwqSg.jpeg)
 
 ### Mel scale 
 
@@ -30,6 +33,8 @@ It scales the frequency in order to match more closely what the human ear can he
 A frequency measured in Hertz (f) can be converted to the Mel scale using the following formula :
 
 ![Mel scale](https://cdn-images-1.medium.com/max/1600/1*64Wucrt-BeUH9ZVyOHyi2A.jpeg)
+
+Here, Filter Bank refers to the mel filters (coverting to mel scale) and Cepstral Coefficients are nothing but MFCCs.
 
 
 
