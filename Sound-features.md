@@ -20,6 +20,19 @@ The audio signal is a three-dimensional signal in which three axes represent tim
 
 - Result: spectrum of the log of the spectrum of the time signal -> was named cepstrum 
 
-References:
+
+### Mel scale 
+
+Def: a scale that relates the perceived frequency of a tone to the actual measured frequency. 
+
+It scales the frequency in order to match more closely what the human ear can hear (humans are better at identifying small changes in speech at lower frequencies, The range of human hearing is 20Hz to 20kHz). 
+
+A frequency measured in Hertz (f) can be converted to the Mel scale using the following formula :
+
+![Mel scale](https://cdn-images-1.medium.com/max/1600/1*64Wucrt-BeUH9ZVyOHyi2A.jpeg)
+
+
+
+### References:
 
 [Extract features](https://towardsdatascience.com/extract-features-of-music-75a3f9bc265d) 
