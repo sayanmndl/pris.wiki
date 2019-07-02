@@ -2,6 +2,20 @@ Extraction of features is a very important part in analyzing and finding relatio
 
 The audio signal is a three-dimensional signal in which three axes represent time, amplitude and frequency.
 
+- Frequency – The number of cycles with respect to time (in seconds). Hertz is the unit.
+
+x Hz = x cycles per second.
+
+- Amplitude – Depicts the loudness of the sound, the size of each cycle.
+
+These encrypted characteristics are then decrypted by our ears to form a sound. Human capability falls in 20 Hz – 20,000 Hz.
+
+- The perceiving sense of the sound entirely depends on the frequency of the pure tone. 
+
+For example, the tone with an amplitude of 10 and frequency 1000 Hz will be louder than the one with an amplitude of 10 but a frequency of 30 Hz.
+
+
+
 ![Signal processing ](https://cdn-images-1.medium.com/max/1600/1*kLLpD8FvzOcMmuxf4cT0Pw.png)
 
 `mfcc, chroma, mel, spect, tonnetz = fex.extract_feature(ns,fs)`
