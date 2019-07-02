@@ -41,3 +41,5 @@ Here, Filter Bank refers to the mel filters (coverting to mel scale) and Cepstra
 ### References:
 
 [Extract features](https://towardsdatascience.com/extract-features-of-music-75a3f9bc265d) 
+
+[Dummy to MFCC](https://medium.com/prathena/the-dummys-guide-to-mfcc-aceab2450fd)
